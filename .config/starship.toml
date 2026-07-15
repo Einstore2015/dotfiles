@@ -27,6 +27,7 @@ add_newline = true
 
 palette = "normal"
 
+scan_timeout = 100  # 单位毫秒，默认 30
 
 [palettes.normal]
 arrow = "#333533"
