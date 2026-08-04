@@ -1,0 +1,11 @@
+# Never track machine-local, tool-auto-injected shell config.
+# conda/mamba/nvm/etc. installers rewrite these files wholesale — letting
+# chezmoi manage them causes conflicts. See dot_bashrc for the sourcing hook.
+.bashrc.local
+.zshrc.local
+
+# fish auto-sources every *.fish file in conf.d/ on startup, independent of
+# config.fish — this is fish's own equivalent of the .bashrc.local mechanism.
+# Tool installers (rustup, uv, mamba, ...) should write their init blocks here
+# instead of into config.fish, so chezmoi never fights them over it.
+.config/fish/conf.d
