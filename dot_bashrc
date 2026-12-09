@@ -6,7 +6,9 @@
 [[ $- != *i* ]] && return
 
 alias ls='ls --color=auto'
-alias ll='lsd -alF'
+alias l1='lsd -1F'
+alias ll='lsd -lF'
+alias lla='lsd -alF'
 alias grep='grep --color=auto'
 
 PS1='[\u@\h \W]\$ '
