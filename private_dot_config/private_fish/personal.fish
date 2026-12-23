@@ -1,4 +1,6 @@
-starship init fish | source
+if type -q starship
+    starship init fish | source
+end
 
 alias ls='lsd'
 alias l1='lsd -1F'

@@ -4,6 +4,7 @@
 .bashrc.local
 .zshrc.local
 .config/fish/config.fish
+.config/fish/fish_variables
 .config/fish/conf.d
 .config/kitty/dank-tabs.conf
 .config/kitty/dank-theme.conf
